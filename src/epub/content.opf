@@ -65,8 +65,9 @@
 		<link href="https://en.wikipedia.org/wiki/James_Henry_Beard" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/nr99035014.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Don Lainson</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Lainson, Don</meta>
+		<dc:contributor id="transcriber-1">Donald Lainson</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Lainson, Donald</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">Don Lainson</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">B. Timothy Keith</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Keith, B. Timothy</meta>
