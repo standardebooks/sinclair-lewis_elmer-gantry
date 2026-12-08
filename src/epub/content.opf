@@ -31,9 +31,9 @@
 		<dc:title id="title">Elmer Gantry</dc:title>
 		<meta property="file-as" refines="#title">Elmer Gantry</meta>
 		<dc:subject id="subject-1">Protestant churches--Clergy</dc:subject>
-		<dc:subject id="subject-2">Evangelists--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh86002068</meta>
+		<dc:subject id="subject-2">Evangelists--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008119954</meta>
 		<meta property="schema:genre">Fiction</meta>
